@@ -65,4 +65,13 @@ except Exception as e:
 ```
 ## Exemple du fichier de log
 ![image](https://user-images.githubusercontent.com/58255353/217589016-e71c8e5b-898e-4a25-90c1-a9ab6d608bf0.png)
+```bash
+2023-02-08 17:30:07,191 - INFO - Commencement
+2023-02-08 17:30:07,191 - DEBUG - La fonction commence
+2023-02-08 17:30:07,191 - DEBUG - Change value
+2023-02-08 17:30:07,191 - ERROR - Exception
+Traceback (most recent call last):
+  File "/home/jeremy/Documents/ETUDE/ESIPE/INFO3/LastProject/AUTOROUTE/Goraphe/scripts/test.py", line 30, in <module>
+    x = a / b
+ZeroDivisionError: division by zero
 ```
