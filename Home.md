@@ -1,6 +1,13 @@
 ## Hibernate
 On peut mettre à jour la base de données à partir des informations. Mais il faut créer au moins la base de données. 
 
+## Dev
+Ip du serveur : 3.127.253.224
+```bash
+ssh -i aws.pem ubuntu@3.127.253.224
+```
+
+
 ## Log
 - [Gestion de log python](logPython)
 
