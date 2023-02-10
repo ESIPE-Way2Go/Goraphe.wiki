@@ -6,7 +6,11 @@ Ip du serveur : 3.127.253.224
 ```bash
 ssh -i aws.pem ubuntu@3.127.253.224
 ```
-
+## Lancer le front
+```
+npm install
+npm run serve
+```
 
 ## Log
 - [Gestion de log python](logPython)
