@@ -17,5 +17,13 @@ npm run serve
 ## Log
 - [Gestion de log python](logPython)
 
+## Thread
+```java
+  t.setName("myThread");
+        t.start();
+        Thread.sleep(1000);
+        t.interrupt();
+```
+
 ## Test
 - [Tutorial test backend](test)
