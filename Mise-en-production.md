@@ -7,4 +7,4 @@
 5. si toutes les étapes précédentes sont faites alors il suffit de lancer le déploiement depuis l'interface de DigitalOcean. On peut lancer le deploiement depuis l'interface de l'application sur DigitalOcean comme present sur cette photo. 
   
 
-<img src="https://user-images.githubusercontent.com/44499833/219414887-fb977c4d-8134-4c0d-b49a-49277fa04713.png" alt= “deploiement button on DigitalOcean” width="auto" height="350">
+<img src="https://user-images.githubusercontent.com/44499833/219414887-fb977c4d-8134-4c0d-b49a-49277fa04713.png" alt=“”  height="350">
