@@ -14,7 +14,7 @@ ssh -i aws.pem ubuntu@3.127.253.224
 3. Exécuter le script ./loadProject.sh
 
 ### Script loadProject.sh
-```
+```bash
 #!/bin/bash
 
 projectDirectory=Goraphe
