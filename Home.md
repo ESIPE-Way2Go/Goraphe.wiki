@@ -7,10 +7,7 @@ https://goraphe.systems/login
 - [Explication pour mise en production](https://github.com/ESIPE-Way2Go/Goraphe/wiki/Mise-en-production)
 
 ## Dev
-Ip du serveur : [3.127.253.224](3.127.253.224)
-```bash
-ssh -i aws.pem ubuntu@3.127.253.224
-```
+
 ### Déploiement
 1. Connecter-vous au serveur avec la commande ci-dessus
 2. Aller dans le répertoire home de l'utilisateur d'ubuntu
