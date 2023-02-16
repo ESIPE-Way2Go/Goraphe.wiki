@@ -3,6 +3,9 @@ On peut mettre à jour la base de données à partir des informations. Mais il f
 ## Production
 https://goraphe.systems/login
 
+
+- [Explication pour mise en production]()
+
 ## Dev
 Ip du serveur : [3.127.253.224](3.127.253.224)
 ```bash
