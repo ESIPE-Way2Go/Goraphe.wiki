@@ -4,7 +4,7 @@ Lancer le script en local consiste à :
 
 Il y a 2 fichiers à modifier : 
 Dans vue.config.js 
-```
+```js
 devServer: {
         proxy: {
             '/api': {
@@ -21,7 +21,7 @@ devServer: {
 Commenter et décommenter le "target" en fonction de si l'application tourne sur le docker ou en local, comme indiqué en commentaire
 
 Dans application.properties : 
-```
+```properties
 #spring.datasource.url=${SPRING_DATASOURCE_URL}
 #spring.datasource.username=${SPRING_DATASOURCE_USERNAME}
 #spring.datasource.password=${SPRING_DATASOURCE_PASSWORD}
