@@ -1,6 +1,7 @@
 Lancer le script en local consiste à : 
-- Lancer le Back avec le main de Way2GoApplication
-- Lancer le Front avec `npm run serve` dans le dossier frontend
+- Lancer la BDD (avec docker ou sans docker, modification à faire est indiquée plus bas)
+- Lancer le Back avec le main de Way2GoApplication (forcément avant le back pour avoir le port 8080)
+- Lancer le Front avec `npm run serve` dans le dossier frontend (si sur windows, à faire sur powershell)
 
 Il y a 2 fichiers à modifier : 
 Dans vue.config.js 
